@@ -25,5 +25,5 @@ class UserRelationMixin:
     def user(cls) -> Mapped["User"]:
         return relationship(
             "User",
-            cls._user_back_populates,
+            back_populates=cls._user_back_populates,
         )
