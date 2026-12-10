@@ -1,3 +1,4 @@
+import uuid
 from datetime import timedelta, datetime, timezone
 
 import jwt
@@ -21,6 +22,7 @@ def encode_jwt(
     to_encode.update(
         exp=expire,
         iat=now,
+        jti=uuid.uuid4().hex,
     )
     encoded = jwt.encode(payload=to_encode, key=private_key, algorithm=algorithm)
     return encoded
