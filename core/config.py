@@ -20,6 +20,7 @@ class AuthJWT(BaseModel):
     public_key_auth: Path = AUTH_KEY_DIR / "jwt-public.pem"
     algorithm: str = "RS256"
     access_token_expire_minutes: int = 15
+    refresh_token_expire_days: int = 30
     # access_token_expire_minutes: int = 3
 
 
