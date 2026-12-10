@@ -3,10 +3,12 @@ from demo_auth.helpers import (
     create_refresh_token,
     TokenInfo,
 )
-from demo_auth.validatiob import validate_auth_user, get_current_active_auth_user
+
 from demo_auth.validation import (
     get_current_token_payload,
     get_current_auth_user_for_refresh,
+    validate_auth_user,
+    get_current_active_auth_user,
 )
 from users.schemas import UserSchema
 from fastapi import (
